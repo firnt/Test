@@ -1,0 +1,21 @@
+body {
+  background-color: #3b3b3b;
+  font-family: Arial, sans-serif;
+  color: #ffffff;
+}
+
+.app {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+.sidebar {
+  width: 250px;
+  background-color: #222324;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+}
+.sidebar-button {
+  color: #fa23;
+}
