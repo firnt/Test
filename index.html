@@ -7,14 +7,30 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="sidebar">
-      <ul class="chatlist">
-        <li>Chat 1</li>
-        <li>Chat 2</li>
-      </ul>
-    </div>
-    <div>
-      <button class="sidebar-button" id="myBtn">Click me</button>
+    <div class="App">
+      <div class="sidebar">
+        <div
+          class="contenedor"
+          style="
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+          "
+        >
+          <p>hola</p>
+          <img src="minimize.svg" width="20" height="20" alt="Minimize icon" />
+        </div>
+
+        <ul class="chatlist">
+          <li><div class="Chatbox">Chat 1</div></li>
+          <li><div class="Chatbox">Mdo</div></li>
+        </ul>
+      </div>
+      <div class="main">
+        <div class="chatcua">
+          <input type="text" placeholder="Escribe tu mensaje aquí" />
+        </div>
+      </div>
     </div>
 
     <script src="script.js"></script>

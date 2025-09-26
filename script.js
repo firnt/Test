@@ -1,4 +1,4 @@
 console.log("Hello world!aaaaaaaaaaaaa");
-document.getElementBy("myBtn").onclick = function () {
-  alert("Button clicked!");
+document.getElementById("myBtn").onclick = function () {
+  console.log("Button clicked!");
 };
